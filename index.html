@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentScout - Intelligent Hiring Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="logo">
+                        <h1>🎯 TalentScout</h1>
+                        <p>Intelligent Hiring Assistant</p>
+                    </div>
+                    <div class="header-info">
+                        <span class="status-indicator">🟢 Online</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="container">
+                <!-- Welcome Screen -->
+                <div id="welcome-screen" class="welcome-screen">
+                    <div class="welcome-card card">
+                        <div class="card__body">
+                            <div class="welcome-content">
+                                <h2>Welcome to TalentScout</h2>
+                                <p>Your intelligent hiring assistant is here to help streamline your interview process. I'll guide you through a comprehensive screening process to better understand your background and technical expertise.</p>
+                                
+                                <div class="process-overview">
+                                    <h3>What to Expect:</h3>
+                                    <ul>
+                                        <li>📝 Personal and professional information collection</li>
+                                        <li>💻 Technical skill assessment based on your tech stack</li>
+                                        <li>⏱️ Process takes approximately 10-15 minutes</li>
+                                        <li>📊 Summary and next steps at the end</li>
+                                    </ul>
+                                </div>
+
+                                <div class="privacy-notice">
+                                    <p><strong>Privacy Notice:</strong> Your information will be handled in compliance with GDPR and data privacy standards. You can request data deletion at any time by contacting hr@talentscout.com</p>
+                                </div>
+
+                                <button class="btn btn--primary btn--lg" id="start-interview">
+                                    Start Interview Process
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chat Interface -->
+                <div id="chat-interface" class="chat-interface hidden">
+                    <div class="chat-container">
+                        <!-- Progress Bar -->
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress-fill"></div>
+                            </div>
+                            <div class="progress-stages">
+                                <span class="stage active" data-stage="0">Info</span>
+                                <span class="stage" data-stage="1">Contact</span>
+                                <span class="stage" data-stage="2">Experience</span>
+                                <span class="stage" data-stage="3">Tech Stack</span>
+                                <span class="stage" data-stage="4">Assessment</span>
+                                <span class="stage" data-stage="5">Complete</span>
+                            </div>
+                        </div>
+
+                        <!-- Chat Messages -->
+                        <div class="chat-messages" id="chat-messages">
+                            <!-- Messages will be dynamically added here -->
+                        </div>
+
+                        <!-- Chat Input -->
+                        <div class="chat-input-container">
+                            <div class="input-group">
+                                <input type="text" id="chat-input" class="form-control" placeholder="Type your response..." disabled>
+                                <button class="btn btn--primary" id="send-button" disabled>Send</button>
+                            </div>
+                            <div class="input-suggestions" id="input-suggestions"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Screen -->
+                <div id="summary-screen" class="summary-screen card hidden">
+                    <div class="card__body">
+                        <h2>Interview Summary</h2>
+                        <div id="summary-content"></div>
+                        <div class="summary-actions">
+                            <button class="btn btn--primary" id="download-summary">Download Summary</button>
+                            <button class="btn btn--secondary" id="restart-interview">Start New Interview</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2025 TalentScout. All rights reserved. | Contact: hr@talentscout.com</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div class="loading-spinner hidden" id="loading-spinner">
+        <div class="spinner"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
